@@ -40,6 +40,12 @@
   :hnuid "sigil"
   :bio "Art-tech software developer and founder.")
 
+ (:name "Aleksei Aleinikov"
+  :site "https://www.alekseialeinikov.com/en/"
+  :blog "https://www.alekseialeinikov.com/en/blog/"
+  :feed "https://www.alekseialeinikov.com/feed-en.xml"
+  :bio "Writes about DevOps, Kubernetes, cloud security and Linux infrastructure.")
+
  (:name "Aleksey Tsalolikhin"
   :site "https://tsalolikhin.com/"
   :blog "https://tsalolikhin.com/posts/"
