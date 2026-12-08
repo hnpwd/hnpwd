@@ -998,9 +998,9 @@
   :bio "Develops tools and generative art.  Writes about software and building websites.")
 
  (:name "Suriya Ganesh Ayyamperumal"
-  :site "https://suriya.cc/"
-  :feed "https://suriya.cc/index.xml"
-  :now "https://suriya.cc/now/"
+  :site "https://subygan.com/"
+  :feed "https://subygan.com/index.xml"
+  :now "https://subygan.com/now/"
   :hnuid "suriya-ganesh"
   :bio "Engineer who loves to write about technology and life.")
 
