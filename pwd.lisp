@@ -196,9 +196,10 @@
 
  (:name "Bisha"
  :site "https://bisha.neocities.org/"
- :blog "https://bisha.neocities.org/blog"
- :feed "https://neocities.org/feed.xml"
- :about "https://bisha.neocities.org/aboutme"
+ :blog "https://bisha.neocities.org/blog/"
+ :feed "https://bisha.neocities.org/feed.xml"
+ :about "https://bisha.neocities.org/aboutme/"
+ :hnuid "bishaxo"
  :bio "Media theorist, webcrafter and artist.  Writes essays and field notes.")
  
  (:name "Brajeshwar Oinam"
