@@ -194,6 +194,14 @@
   :hnuid "bendangelo"
   :bio "Writes about Ruby on Rails, AI and website and app development.")
 
+ (:name "Bisha"
+ :site "https://bisha.neocities.org/"
+ :blog "https://bisha.neocities.org/blog/"
+ :feed "https://bisha.neocities.org/feed.xml"
+ :about "https://bisha.neocities.org/aboutme/"
+ :hnuid "bishaxo"
+ :bio "Media theorist, webcrafter and artist.  Writes essays and field notes.")
+ 
  (:name "Brajeshwar Oinam"
   :site "https://brajeshwar.com/"
   :feed "https://brajeshwar.com/feed.xml"
